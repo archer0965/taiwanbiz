@@ -1,3 +1,4 @@
+/** 平台站長 — 與 NovaOS `platform-admin` 對齊；新增管理者請聯集，勿覆蓋掉此 email。 */
 export const DEVELOPER_EMAILS = ["archer0965@gmail.com"] as const;
 
 /** 種子／示範店主帳號（可於總管理後台再綁定更多 Email） */
