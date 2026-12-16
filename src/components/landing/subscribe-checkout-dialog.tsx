@@ -224,7 +224,7 @@ export function SubscribeCheckoutDialog({ target, onClose }: Props) {
       if (!res.ok || !data.ok) throw new Error(data.error || "開通失敗");
       setSuccessMessage(
         data.message ||
-          `店家已註冊。請登入後台點「開始免費試用七天」開通 ${STANDARD_TRIAL_DAYS} 天全功能${
+          `店家已註冊。請登入後台點「開始免費試用 14 天」開通 ${STANDARD_TRIAL_DAYS} 天全功能${
             foundingTrialSignup ? "（開始試用時占用早鳥名額）" : ""
           }`,
       );
@@ -269,8 +269,8 @@ export function SubscribeCheckoutDialog({ target, onClose }: Props) {
             </h2>
             <p className="mt-1 text-sm text-slate-500">
               {foundingTrialSignup
-                ? `${planName} · 註冊後至後台點「開始免費試用七天」；早鳥終身月 9／半年 85／年 8 折`
-                : `${planName} · 註冊後至後台點「開始免費試用七天」開通 ${STANDARD_TRIAL_DAYS} 天${TRIAL_LABEL}`}
+                ? `${planName} · 註冊後至後台點「開始免費試用 14 天」；早鳥終身月 9／半年 85／年 8 折`
+                : `${planName} · 註冊後至後台點「開始免費試用 14 天」開通 ${STANDARD_TRIAL_DAYS} 天${TRIAL_LABEL}`}
             </p>
             <p className="mt-0.5 text-xs text-slate-400">
               {foundingTrialSignup
@@ -299,7 +299,7 @@ export function SubscribeCheckoutDialog({ target, onClose }: Props) {
             <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-amber-950">
               <p className="text-sm font-semibold">早鳥名額：{FOUNDING_FREE_LABEL}</p>
               <p className="mt-1 text-xs leading-relaxed text-amber-900/80">
-                限量前 {FOUNDING_MEMBER_LIMIT} 名（拓脈獨立計算）。送出後僅完成註冊；請登入後台點「開始免費試用七天」才開通{" "}
+                限量前 {FOUNDING_MEMBER_LIMIT} 名（拓脈獨立計算）。送出後僅完成註冊；請登入後台點「開始免費試用 14 天」才開通{" "}
                 {FOUNDING_TRIAL_DAYS}{" "}
                 天全功能並占用早鳥名額。續約終身月繳 9 折、半年 85 折、整年 8 折（本方案試用後約{" "}
                 {formatTwd(afterFounding)}
@@ -316,7 +316,7 @@ export function SubscribeCheckoutDialog({ target, onClose }: Props) {
                 先註冊・後台開始 {STANDARD_TRIAL_DAYS} 天試用
               </p>
               <p className="mt-1 text-xs leading-relaxed text-teal-900/80">
-                早鳥名額已額滿或未勾選早鳥。送出後完成帳號註冊；請至後台點「開始免費試用七天」開通{" "}
+                早鳥名額已額滿或未勾選早鳥。送出後完成帳號註冊；請至後台點「開始免費試用 14 天」開通{" "}
                 {STANDARD_TRIAL_DAYS}{" "}
                 天全功能。試用後再以綠界正式訂閱。忘記續費可保留網站 30 天。
               </p>

@@ -17,7 +17,7 @@ export default function RefundPage() {
       </p>
       <ul className="mt-6 list-disc space-y-2 pl-5 text-sm text-slate-400">
         <li>取消／退款請先至主站訂閱中控或透過官方 LINE 客服協助。</li>
-        <li>早鳥試用 7 天、特約 14 天；額度與方案顯示衝突時以主站為準。</li>
+        <li>全方案 14 天免費試用；額度與方案顯示衝突時以主站為準。</li>
       </ul>
       <div className="mt-8 flex flex-wrap gap-4 text-sm">
         <a

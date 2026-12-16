@@ -22,7 +22,7 @@ export async function GET() {
     /** @deprecated 請改用 rates；保留年繳倍率相容舊前端 */
     rate: FOUNDING_MEMBER_RATE,
     rates: FOUNDING_CYCLE_RATES,
-    /** hub SSOT：早鳥／一般 7 天；特約／大使 14 天 */
+    /** hub SSOT：全方案 14 天試用 */
     trialDays: {
       earlyBird: FOUNDING_TRIAL_DAYS,
       standard: STANDARD_TRIAL_DAYS,

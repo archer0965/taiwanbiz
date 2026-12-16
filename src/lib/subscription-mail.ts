@@ -571,7 +571,7 @@ export async function sendAdminNewStoreNotify(input: {
       ? `月費原價：NT$ ${input.listAmount.toLocaleString("zh-TW")}`
       : "",
     input.isFoundingMember
-      ? "早鳥資格：是（7 天試用後續費終身月 9／半年 85／年 8 折）"
+      ? "早鳥資格：是（14 天試用後續費終身月 9／半年 85／年 8 折）"
       : "早鳥資格：否",
     input.billingMethod ? `付款方式：${input.billingMethod}` : "",
     "",

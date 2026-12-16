@@ -256,7 +256,7 @@ export function BillingPanel() {
                     <p className="font-medium">{START_TRIAL_BUTTON_LABEL}</p>
                     <p className="mt-1 text-xs text-amber-900/80">
                       註冊不會自動開始試用。點下方按鈕後，本站立即開通全功能並倒數
-                      7 天；早鳥名額（本站獨立 15 名）於開始試用時占用，終身月繳
+                      14 天；早鳥名額（本站獨立 15 名）於開始試用時占用，終身月繳
                       9 折、半年 85 折、整年 8 折。
                     </p>
                     <Button

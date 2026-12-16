@@ -44,7 +44,7 @@ export type TenantRecord = {
   pageViews: number;
   ownerEmail: string;
   createdAt: string;
-  /** 是否占用早鳥名額（前 15 組：7 天試用＋終身月 9／半年 85／年 8 折） */
+  /** 是否占用早鳥名額（前 15 組：14 天試用＋終身月 9／半年 85／年 8 折） */
   isFoundingMember: boolean;
   /** 慣用續約金流 */
   billingMethod: TenantBillingMethod;
@@ -287,7 +287,7 @@ export function isTenantBookingSuspended(
   if (!tenant) return false;
   if (tenant.status === "Suspended") return true;
   if (isTenantOnTrial(tenant, now)) return false;
-  // Registered but not yet clicked「開始免費試用七天」, and never paid
+  // Registered but not yet clicked「開始免費試用 14 天」, and never paid
   if (
     !tenant.lastPaymentAt &&
     !tenant.trialStartedAt &&
@@ -300,7 +300,7 @@ export function isTenantBookingSuspended(
   return false;
 }
 
-/** 後台是否可顯示「開始免費試用七天」 */
+/** 後台是否可顯示「開始免費試用 14 天」 */
 export function canStartTenantTrial(
   tenant: Pick<
     TenantRecord,
