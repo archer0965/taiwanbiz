@@ -11,5 +11,4 @@ export const NOVAOS_MATRIX = [
   { name: "拓脈預約", href: "https://taiwanbiz.vercel.app/dashboard" },
   { name: "Nova商譽寶", href: "https://paycheck.com.de/novashield" },
   { name: "訂閱管家", href: "https://temporary-speedy-reef-cy4xhhu.vercel.app/app" },
-  { name: "拓維空間", href: "https://novadimension.vercel.app" },
 ] as const;
