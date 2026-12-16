@@ -103,7 +103,7 @@ export function FoundingPromoFloat() {
               ))}
             </ul>
             <p className="mt-1 text-[11px] leading-relaxed text-[#f7efe8]/90 sm:hidden">
-              後台開始 7 天試用・終身月 9／半年 85／年 8 折・名額本站獨立計算
+              後台開始 14 天試用・終身月 9／半年 85／年 8 折・名額本站獨立計算
             </p>
             {!soldOut ? (
               <Link

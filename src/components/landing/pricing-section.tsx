@@ -251,7 +251,7 @@ export function PricingSection({ showHeading = true, className }: Props) {
             className="bg-amber-800 text-white hover:bg-amber-900"
             onClick={() => openFoundingCheckout()}
           >
-            註冊早鳥意向（後台開始 7 天試用＋月 9／半年 85／年 8 折）
+            註冊早鳥意向（後台開始 14 天試用＋月 9／半年 85／年 8 折）
           </Button>
         </div>
 
@@ -438,7 +438,7 @@ function PlanCard({
             </p>
             {plan.recommended ? (
               <p className="mt-1.5 text-xs text-stone-500 sm:text-sm">
-                早鳥 15 名：後台開始 7 天試用，續費{" "}
+                早鳥 15 名：後台開始 14 天試用，續費{" "}
                 <span className="font-semibold tabular-nums text-rose-800">
                   {formatTwd(foundingMonthly)}
                 </span>

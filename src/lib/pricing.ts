@@ -41,7 +41,7 @@ export const marketTypes: MarketType[] = [
 ];
 
 export const PRICING_NOTE =
-  "所有方案皆可隨時升降級。先註冊並登入後台，再點「開始免費試用七天」開通全功能（註冊拓新雲端或本站帳號本身不會開始試用）。訂閱費用為拓脈平台月費／年費，與店內現場收款無關。價格與折扣以拓新雲端主站（paycheck.com.de）為權威：早鳥／一般試用 7 天、特約店家 14 天；早鳥限定 15 名（本站獨立計算）終身月繳 9 折、半年 85 折、整年 8 折；特約店家續約月 9／半年 82／年 75 折。訂閱管家為永久免費個人工具，不含在拓脈付費方案內。忘記續費可保留網站 30 天。";
+  "所有方案皆可隨時升降級。先註冊並登入後台，再點「開始免費試用 14 天」開通全功能（註冊拓新雲端或本站帳號本身不會開始試用）。訂閱費用為拓脈平台月費／年費，與店內現場收款無關。價格與折扣以拓新雲端主站（paycheck.com.de）為權威：全方案 14 天免費試用；早鳥限定 15 名（本站獨立計算）終身月繳 9 折、半年 85 折、整年 8 折；特約店家續約月 9／半年 82／年 75 折。訂閱管家為永久免費個人工具，不含在拓脈付費方案內。忘記續費可保留網站 30 天。";
 
 /** @deprecated 網拍方案已下架；保留常數避免舊匯入炸掉 */
 export const SHOP_PRICING_NOTE =
@@ -117,16 +117,16 @@ export const FOUNDING_MEMBER_LIMIT = 15;
 export const FOUNDING_FREE_YEARS = 10;
 
 /** 早鳥試用天數（hub TIER_META.early_bird.trialDays） */
-export const FOUNDING_TRIAL_DAYS = 7;
+export const FOUNDING_TRIAL_DAYS = 14;
 
-/** 一般新店試用天數（hub TIER_META.general.trialDays；與早鳥同為 7） */
-export const STANDARD_TRIAL_DAYS = 7;
+/** 一般新店試用天數（hub TIER_META.general.trialDays；與早鳥同為 14） */
+export const STANDARD_TRIAL_DAYS = 14;
 
 /** 特約店家試用天數（hub TIER_META.vip.trialDays） */
 export const PARTNER_TRIAL_DAYS = 14;
 
 /** 後台 CTA */
-export const START_TRIAL_BUTTON_LABEL = "開始免費試用七天";
+export const START_TRIAL_BUTTON_LABEL = "開始免費試用 14 天";
 
 /** @deprecated 請改用 FOUNDING_TRIAL_DAYS／STANDARD_TRIAL_DAYS；保留相容舊文案 */
 export const TRIAL_DAYS = FOUNDING_TRIAL_DAYS;
@@ -134,10 +134,10 @@ export const TRIAL_DAYS = FOUNDING_TRIAL_DAYS;
 export const TRIAL_LABEL = "免費全功能試用期";
 
 export const FOUNDING_FREE_LABEL =
-  "早鳥限定 15 名：後台開始試用後 7 天全功能，續約終身月 9／半年 85／年 8 折";
+  "早鳥限定 15 名：後台開始試用後 14 天全功能，續約終身月 9／半年 85／年 8 折";
 
 /**
- * 試用天數：特約店家 14；早鳥與一般皆 7（對齊 hub STANDARD／founding／vip）。
+ * 試用天數：早鳥／一般／特約一律 14 天（對齊 hub STANDARD／founding／vip）。
  */
 export function trialDaysFor(
   isFoundingMember: boolean,
@@ -150,8 +150,8 @@ export function trialDaysFor(
 
 /** 前 15 組早鳥優惠項目（主頁浮動框／定價文案共用） */
 export const FOUNDING_BENEFITS = [
-  "後台點「開始免費試用七天」後開通全功能（註冊本身不會開始試用）",
-  `全功能免費試用 ${FOUNDING_TRIAL_DAYS} 天（早鳥／一般；特約店家為 ${PARTNER_TRIAL_DAYS} 天）`,
+  "後台點「開始免費試用 14 天」後開通全功能（註冊本身不會開始試用）",
+  `全方案 14 天免費試用`,
   "早鳥終身續約：月繳 9 折、半年 85 折、整年 8 折",
   "試用到期前 3 天與前 1 天自動提醒續約",
   "早鳥資格終身有效：升降級後續費仍享折扣",
@@ -309,7 +309,7 @@ export const pricingCategories: PricingCategory[] = [
     label: "自主經營",
     enLabel: "Self-Serve",
     description:
-      "基礎版打通預約與通知；旗艦版加上微型官網與刮刮樂留客。先註冊登入後台，再點「開始免費試用七天」：早鳥／一般 7 天試用；早鳥 15 名終身月 9／半年 85／年 8 折（本站獨立名額）；特約店家 14 天試用（月 9／半年 82／年 75 折）。",
+      "基礎版打通預約與通知；旗艦版加上微型官網與刮刮樂留客。先註冊登入後台，再點「開始免費試用 14 天」：全方案 14 天免費試用；早鳥 15 名終身月 9／半年 85／年 8 折（本站獨立名額）；特約店家續約月 9／半年 82／年 75 折。",
     plans: [
       {
         id: "starter",
@@ -359,8 +359,8 @@ export const shopPricingCategory = {
 export const PRICING_FAQS = [
   {
     id: "q0",
-    question: "早鳥、一般與特約的試用天數有什麼差別？",
-    answer: `以拓新雲端主站為準：早鳥名額限量 ${FOUNDING_MEMBER_LIMIT} 名（拓脈獨立計算），於後台點「開始免費試用七天」後開通 ${FOUNDING_TRIAL_DAYS} 天全功能，並鎖定終身月繳 9 折、半年 85 折、整年 8 折。額滿後一般新店同為 ${STANDARD_TRIAL_DAYS} 天試用、續約依原價。特約店家經主站人工審核後為 ${PARTNER_TRIAL_DAYS} 天試用，續約月 9／半年 82／年 75 折。註冊帳號本身不會開始試用。忘記續費時網站可保留 30 天。`,
+    question: "試用天數是幾天？早鳥、一般與特約有什麼差別？",
+    answer: `以拓新雲端主站為準：全方案 14 天免費試用。早鳥名額限量 ${FOUNDING_MEMBER_LIMIT} 名（拓脈獨立計算），於後台點「開始免費試用 14 天」後開通全功能，並鎖定終身月繳 9 折、半年 85 折、整年 8 折。額滿後一般新店同樣 14 天試用、續約依原價。特約店家經主站人工審核後同樣 14 天試用，續約月 9／半年 82／年 75 折。註冊帳號本身不會開始試用。忘記續費時網站可保留 30 天。`,
   },
   {
     id: "q1",
